@@ -1,0 +1,17 @@
+# 公開枠の台帳(クラウド執筆タスク用)
+
+WordPress上の予約はクラウドから見えないため、**この台帳+queue/内JSONのpublish_atが公開枠の正**。入稿(export-queue.py+push)したら必ずここに1行追記する。
+
+公開枠: 毎日 07:00 / 12:00 / 19:00(JST)。空き枠は日付順・時刻順で最も早いものから埋める。
+
+## 予約済みの枠
+- 2026-12-27 07:00 adhd-nenmatsu-rhythm (WP716)
+- 2026-12-28 07:00 adhd-shinnen-mokuhyo (WP710)
+- 2026-12-29 07:00 kakutei-shinkoku-sakinobashi (WP719)
+- 2026-12-30 07:00 adhd-hamigaki-dekinai (WP713)
+- 2026-12-31 07:00 adhd-asa-shitaku (WP722)
+- 2027-01-01 07:00 adhd-reizouko-kanri (WP725)
+- 2027-01-02 07:00 adhd-desk-katazuke (WP728)
+- 2027-01-03 07:00 adhd-kaiwasure (WP731)
+- 2027-01-04 07:00 adhd-kagi-nakusu (WP735)
+- 2027-01-05 07:00 adhd-shimekiri-taisaku (WP736)
