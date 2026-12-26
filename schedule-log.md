@@ -15,3 +15,4 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2027-01-03 07:00 adhd-kaiwasure (WP731)
 - 2027-01-04 07:00 adhd-kagi-nakusu (WP735)
 - 2027-01-05 07:00 adhd-shimekiri-taisaku (WP736)
+- 2026-12-27 12:00 adhd-yusen-juni
