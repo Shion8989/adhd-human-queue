@@ -18,3 +18,6 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2026-12-27 12:00 adhd-yusen-juni
 - 2026-12-27 19:00 adhd-yoyaku-dekinai
 - 2026-12-28 12:00 adhd-kaigi-shuchu
+- 2026-12-28 19:00 adhd-hikkoshi-junbi
+- 2026-12-29 12:00 adhd-multitask
+- 2026-12-29 19:00 adhd-houkoku-nigate
