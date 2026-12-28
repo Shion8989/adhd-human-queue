@@ -27,3 +27,6 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2026-12-31 19:00 adhd-juuden-wasure
 - 2027-01-01 12:00 adhd-yasumiake
 - 2027-01-01 19:00 adhd-shitsumon-dekinai
+- 2027-01-02 12:00 adhd-ryoko-junbi
+- 2027-01-02 19:00 adhd-obento-tsuzukanai
+- 2027-01-03 12:00 adhd-hanashi-nagai
