@@ -25,3 +25,4 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2026-12-30 19:00 adhd-password-wasureru
 - 2026-12-31 12:00 adhd-fuku-erabenai
 - 2026-12-31 19:00 adhd-juuden-wasure
+- 2027-01-01 12:00 adhd-yasumiake
