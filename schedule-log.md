@@ -33,3 +33,4 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2027-01-03 19:00 adhd-jibun-app
 - 2027-01-04 12:00 adhd-shiryo-sakusei
 - 2027-01-04 19:00 adhd-tetsuzuki-dekinai
+- 2027-01-05 12:00 adhd-dokusho-nigate
