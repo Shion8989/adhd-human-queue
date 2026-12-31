@@ -37,3 +37,6 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2027-01-05 19:00 adhd-gijiroku-torenai
 - 2027-01-06 07:00 adhd-benkyou-dekinai
 - 2027-01-06 12:00 adhd-midashinami
+- 2027-01-06 19:00 adhd-densha-norisugoshi
+- 2027-01-07 07:00 adhd-zatsudan-nigate
+- 2027-01-07 12:00 adhd-yakusoku-wasureru
