@@ -40,3 +40,6 @@ WordPress上の予約はクラウドから見えないため、**この台帳+qu
 - 2027-01-06 19:00 adhd-densha-norisugoshi
 - 2027-01-07 07:00 adhd-zatsudan-nigate
 - 2027-01-07 12:00 adhd-yakusoku-wasureru
+- 2027-01-07 19:00 adhd-shiji-rikai
+- 2027-01-08 07:00 adhd-jimu-sagyou
+- 2027-01-08 12:00 adhd-namae-oboerarenai
